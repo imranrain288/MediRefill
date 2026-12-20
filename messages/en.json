@@ -1,0 +1,98 @@
+{
+  "app": {
+    "name": "MediRefill",
+    "tagline": "Medicine refill reminders for Nepal families & FEFO expiry tracking for pharmacies",
+    "calendarAD": "AD",
+    "calendarBS": "BS (वि.सं.)"
+  },
+  "nav": {
+    "home": "Home",
+    "patient": "Patient & Family",
+    "pharmacy": "Pharmacy",
+    "account": "Privacy & Data",
+    "login": "Sign in",
+    "register": "Create account",
+    "logout": "Sign out"
+  },
+  "landing": {
+    "heroTitle": "Never run out of regular medicines. Never lose stock to expiry.",
+    "heroSubtitle": "Built for Nepal with Asia/Kathmandu time, Bikram Sambat dates, and bilingual English / Nepali support.",
+    "patientCta": "Patient & Family Portal",
+    "pharmacyCta": "Pharmacy Inventory Portal",
+    "patientCardTitle": "For Patients & Families",
+    "patientBullets": [
+      "Track regular medicines for yourself, parents, or children in one account",
+      "Automatic 'runs out in X days' refill countdowns",
+      "Configurable advance reminders (e.g. 7 days & 2 days before run-out)",
+      "One-tap 'Mark as refilled' stock updates and optional daily dose reminders"
+    ],
+    "pharmacyCardTitle": "For Nepal Pharmacies",
+    "pharmacyBullets": [
+      "Batch-level inventory with MRP, purchase/selling price, supplier & expiry",
+      "FEFO (First-Expired, First-Out) sell-first recommendations",
+      "30 / 60 / 90-day expiry alerts, expired quarantine, and daily email digest",
+      "CSV import/export and full stock movement log (sold, purchased, adjusted, discarded)"
+    ]
+  },
+  "auth": {
+    "loginTitle": "Sign in to MediRefill",
+    "registerTitle": "Create your MediRefill account",
+    "fullName": "Full name",
+    "email": "Email address",
+    "emailHint": "Format: you@example.com",
+    "emailError": "Enter an email address in the format you@example.com.",
+    "password": "Password",
+    "passwordError": "Password must be at least 8 characters and include uppercase, lowercase, and a number.",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "phone": "Phone number (optional, Nepal)",
+    "role": "Account type",
+    "rolePatient": "Patient / Family Caregiver",
+    "rolePharmacy": "Pharmacy Owner",
+    "consentLabel": "I understand MediRefill is not medical advice, does not sell medicines, and I consent to encrypted storage of my medicine reminder data (which I can export or delete anytime).",
+    "signInButton": "Sign in",
+    "createAccountButton": "Create account",
+    "noAccount": "New to MediRefill?",
+    "haveAccount": "Already have an account?"
+  },
+  "patient": {
+    "title": "Patient & Family Refill Dashboard",
+    "addMedicine": "Add medicine",
+    "addFamily": "Add family member",
+    "runningLow": "Running low / out",
+    "upcomingRefills": "Upcoming refills",
+    "activeMedicines": "Active medicines",
+    "familyProfiles": "Family profiles",
+    "markRefilled": "Mark as refilled",
+    "runsOutIn": "Runs out in {days} days",
+    "overdue": "Due / out of stock",
+    "refillHistory": "Recent refill history",
+    "allMembers": "All family members",
+    "noMedicines": "No medicines added yet. Add your first regular medicine to start refill countdowns."
+  },
+  "pharmacy": {
+    "title": "Pharmacy Inventory & FEFO Dashboard",
+    "tabInventory": "Inventory",
+    "tabFefo": "Expiry & FEFO Alerts",
+    "tabMovements": "Stock Movements",
+    "tabCsv": "CSV Import / Export",
+    "tabProfile": "Pharmacy Profile",
+    "addBatch": "Add batch",
+    "recordMovement": "Record movement",
+    "expired": "Expired (Do Not Sell)",
+    "expiring30": "Expiring ≤ 30 days",
+    "expiring60": "Expiring 31–60 days",
+    "expiring90": "Expiring 61–90 days",
+    "lowStock": "Low stock",
+    "setupPrompt": "Complete your pharmacy profile (name, district, phone, location) to start managing inventory."
+  },
+  "account": {
+    "title": "Privacy, Consent & Your Data",
+    "exportTitle": "Export my data",
+    "exportDesc": "Download a complete JSON copy of your account, family profiles, decrypted medicine schedules, and refill history.",
+    "exportBtn": "Download my data (JSON)",
+    "deleteTitle": "Delete my account and data",
+    "deleteDesc": "Permanently remove your account and all health or pharmacy records from MediRefill. This cannot be undone.",
+    "deleteBtn": "Delete my account permanently"
+  }
+}
